@@ -1,6 +1,6 @@
 # Sales Performance Dashboard (Excel)
 
-![Dashboard Preview](dashboard-preview.png)
+![Dashboard Preview](Code_Generated_Image.png)
 
 An interactive Excel Sales Performance Dashboard built on **1,200 orders (2024–2025)** for Brightdesk Supply (fictional dataset). Designed for business owners and managers to track revenue, profit, and trends without manual calculations.
 
